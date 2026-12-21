@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/prices/
+data/prices_full/
+data/hourly/
+*.zip
