@@ -2,7 +2,7 @@
 
 Code, coin lists and dated research logs for:
 
-> Chowdhry, M. A. (2026). *Can You Pick the Next 100x? Base Rates and Eight Pre-Registered Tests on 480 Crypto Coins, Dead Coins Included, 2017–2026.* IIR Working Paper 2026-05, Islamic Investment Research. https://islamicinvestmentresearch.com/papers/2026-05
+> Chowdhry, M. A. (2026). *Can You Pick the Next 100x? Base Rates and Eight Pre-Registered Tests on 480 Crypto Coins, Dead Coins Included, 2017–2026.* IIR Working Paper 2026-05, Islamic Investment Research. https://islamicinvestmentresearch.com/papers/2026-05 | DOI: https://doi.org/10.5281/zenodo.25504763
 
 ## Paper
 
@@ -12,7 +12,7 @@ The paper asks three questions about every coin traded against USDT on Binance, 
 2. **Can the winners be found in advance?** Eight tests, each with its rules and pass mark written before it ran: breakout momentum, single and combined price-and-volume traits, six traits from published papers, and project traits at day 90. None beat holding Bitcoin after costs.
 3. **Can they be harvested?** Selling at 3x, 5x or 10x targets, or with resting limit orders checked against hourly data, did worse than not selling.
 
-An indicative Shariah screen (excluding lending, yield, derivatives, exchange, liquid-staking, gambling and non-project tokens) did not cost returns: the excluded coins did worse. The 2025–2026 data stayed locked until every test had run; the locked test is in part 3.
+An indicative Shariah screen (excluding lending, yield, derivatives, exchange, liquid-staking, gambling and non-project tokens) did not cost returns: the excluded coins were delisted more often and, in 2020–2023, did worse in every year. In the 2025 snapshots the picture was mixed. The 2025–2026 data stayed locked until every test had run; the locked test is in part 3.
 
 ## Rules of the research
 
